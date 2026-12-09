@@ -1,0 +1,8 @@
+{
+  "resourceType": "Patient",
+  "id": "p1",
+  "identifier": [{"system": "urn:oid:1.2.36.146.595.217.0.1", "value": "MRN-12345"}],
+  "name": [{"use": "official", "family": "Sharma", "given": ["Anita"]}],
+  "gender": "female",
+  "birthDate": "1990-05-14"
+}

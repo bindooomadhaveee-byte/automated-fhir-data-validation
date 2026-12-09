@@ -1,0 +1,15 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {"resource": {"resourceType": "Patient", "id": "p1", "identifier": [{"value": "MRN-1"}],
+      "name": [{"family": "Rao", "given": ["Sita"]}], "gender": "female", "birthDate": "1985-02-03"}},
+    {"resource": {"resourceType": "Observation", "id": "o1", "status": "final",
+      "code": {"coding": [{"system": "http://loinc.org", "code": "29463-7", "display": "Body Weight"}]},
+      "subject": {"reference": "Patient/p1"}, "effectiveDateTime": "2024-03-01T10:00:00Z",
+      "valueQuantity": {"value": 62.5, "unit": "kg", "system": "http://unitsofmeasure.org", "code": "kg"}}},
+    {"resource": {"resourceType": "Observation", "id": "o2", "status": "final",
+      "code": {"text": "Heart rate"}}},
+    {"resource": {"resourceType": "Banana", "id": "x"}}
+  ]
+}
